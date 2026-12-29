@@ -1,0 +1,11 @@
+this-is-exact-root
+
+All *-SNAPSHOT (but not *-POST-SNAPSHOT) versions within AO Payments are exactly matched within a release.
+
+Projects are only bumped to next *-SNAPSHOT on an as-needed basis.  But once on *-SNAPSHOT, they are moved forward
+together as the next release.
+
+When the first module in a release requires a MINOR update, all existing PATCH-only *-SNAPSHOT are also moved to the
+new MINOR update version.
+
+AO Payments does not bump and release all modules on a MAJOR update.
